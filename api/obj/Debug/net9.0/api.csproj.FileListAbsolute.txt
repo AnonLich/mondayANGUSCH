@@ -1,0 +1,14 @@
+/Users/melvinpalmquist/Kul_kod/mondayANGUCSH/api/bin/Debug/net9.0/api
+/Users/melvinpalmquist/Kul_kod/mondayANGUCSH/api/bin/Debug/net9.0/api.deps.json
+/Users/melvinpalmquist/Kul_kod/mondayANGUCSH/api/bin/Debug/net9.0/api.runtimeconfig.json
+/Users/melvinpalmquist/Kul_kod/mondayANGUCSH/api/bin/Debug/net9.0/api.dll
+/Users/melvinpalmquist/Kul_kod/mondayANGUCSH/api/bin/Debug/net9.0/api.pdb
+/Users/melvinpalmquist/Kul_kod/mondayANGUCSH/api/obj/Debug/net9.0/api.GeneratedMSBuildEditorConfig.editorconfig
+/Users/melvinpalmquist/Kul_kod/mondayANGUCSH/api/obj/Debug/net9.0/api.AssemblyInfoInputs.cache
+/Users/melvinpalmquist/Kul_kod/mondayANGUCSH/api/obj/Debug/net9.0/api.AssemblyInfo.cs
+/Users/melvinpalmquist/Kul_kod/mondayANGUCSH/api/obj/Debug/net9.0/api.csproj.CoreCompileInputs.cache
+/Users/melvinpalmquist/Kul_kod/mondayANGUCSH/api/obj/Debug/net9.0/api.dll
+/Users/melvinpalmquist/Kul_kod/mondayANGUCSH/api/obj/Debug/net9.0/refint/api.dll
+/Users/melvinpalmquist/Kul_kod/mondayANGUCSH/api/obj/Debug/net9.0/api.pdb
+/Users/melvinpalmquist/Kul_kod/mondayANGUCSH/api/obj/Debug/net9.0/api.genruntimeconfig.cache
+/Users/melvinpalmquist/Kul_kod/mondayANGUCSH/api/obj/Debug/net9.0/ref/api.dll
